@@ -12,7 +12,6 @@ caikdemoraes@gmail.com
 * Técnico em informática – Etec Dr. Celso Giglio (Osasco II) – Completo.
 * Ensino médio – E. E. Prof. José Liberatti – Completo.
 ## Projetos entregues
-### Projeto de MEI: https://www.kaosoftwares.com.br/
 * https://www.castelodacortina.com.br/
 * https://www.seteguias.com.br/
 * https://www.pordentrodocasco.com/
