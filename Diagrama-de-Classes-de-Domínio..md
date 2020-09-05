@@ -1,0 +1,1 @@
+[![DiagramaClassesDeDominio.png](https://i.postimg.cc/23RTtvw5/Captura-de-tela-de-2020-09-05-08-12-44.png)](https://postimg.cc/SYdW2nH0)
