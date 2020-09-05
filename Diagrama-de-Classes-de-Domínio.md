@@ -1,0 +1,1 @@
+[![Diagrama de Domínio](https://i.postimg.cc/59Xtb580/diagrama-Dominio.png)](https://postimg.cc/QVrDqT4G)
