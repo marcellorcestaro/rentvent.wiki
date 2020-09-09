@@ -1,0 +1,1 @@
+[![Diagrama de Maquina de Estados](https://i.postimg.cc/SQVWgZxq/diagrama-Maquina-Estados.png)](https://postimg.cc/w3yyvQNb)
