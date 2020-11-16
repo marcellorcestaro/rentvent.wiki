@@ -96,5 +96,3 @@
 4. Sistema informa dados de locação para confirmação
 
 ***
-# Diagrama de Classes
-[![Diagrama-Classes-Projeto-Diagrama-Classes-2.png](https://i.postimg.cc/6qNR0Jqq/Diagrama-Classes-Projeto-Diagrama-Classes-2.png)](https://postimg.cc/62YyWPdx)  
