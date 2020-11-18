@@ -1,5 +1,5 @@
 ## Caso de Uso - Aprovar Locação
-[![Aprovar-Locacao-Interaction1-Aprovar-Loca-o-10.png](https://i.postimg.cc/ncgStMXQ/Aprovar-Locacao-Interaction1-Aprovar-Loca-o-10.png)](https://postimg.cc/QHgJQ8kX)
+[![Aprovar-Locacao-Interaction1-Aprovar-Loca-o-10.png](https://i.postimg.cc/D0yK9Rb4/Aprovar-Locacao-Interaction1-Aprovar-Loca-o-10.png)](https://postimg.cc/3466pS13)
 **Resumo:** Locador aprova a Locação do Locatário  
 **Ator Primário:** Locador  
 **Precondições:**
@@ -14,7 +14,7 @@
 ***
 
 ### Caso de Uso - Alugar Espaço
-[![Diagramas-De-Sequencia-Interaction1-Alugar-Espa-o-3.png](https://i.postimg.cc/zXs7cMQC/Diagramas-De-Sequencia-Interaction1-Alugar-Espa-o-3.png)](https://postimg.cc/svJ5Bnsx)
+[![Diagramas-De-Sequencia-Interaction1-Alugar-Espa-o-3.png](https://i.postimg.cc/85T8vx4X/Diagramas-De-Sequencia-Interaction1-Alugar-Espa-o-3.png)](https://postimg.cc/HJvPDZfb)
 **Resumo:** Locatário busca espaço para locação  
 **Ator Primário:** Locatário  
 **Precondições:**  
@@ -31,7 +31,7 @@
 ***
 
 ## Caso de Uso - Registrar Espaço
-[![Registrar-Espaco-Interaction1-Registrar-Espa-o-11.png](https://i.postimg.cc/zvLwdSS2/Registrar-Espaco-Interaction1-Registrar-Espa-o-11.png)](https://postimg.cc/zHrRvhQT)
+[![Registrar-Espaco-Interaction1-Registrar-Espa-o-11.png](https://i.postimg.cc/j2kBG2bB/Registrar-Espaco-Interaction1-Registrar-Espa-o-11.png)](https://postimg.cc/hQTCmSh0)
 **Resumo:** Locador registra um espaço em sua conta  
 **Ator Primário:** Locador  
 **Precondições:**
@@ -47,7 +47,7 @@
 ***
 
 ## Caso de Uso - Aprovar Espaço
-[![Aprovar-Espaco-Interaction1-Aprovar-Espa-o-12.png](https://i.postimg.cc/vZ7rSmfy/Aprovar-Espaco-Interaction1-Aprovar-Espa-o-12.png)](https://postimg.cc/TKw5KftN)
+[![Aprovar-Espaco-Interaction1-Aprovar-Espa-o-12.png](https://i.postimg.cc/WbCQ8dSk/Aprovar-Espaco-Interaction1-Aprovar-Espa-o-12.png)](https://postimg.cc/kBN1XX0J)
 **Resumo:** Administrador aprova Espaço  
 **Ator Primário:** Administrador  
 **Precondições:**
@@ -63,7 +63,7 @@
 ***
 
 ## Caso de Uso - Avaliar Espaço
-[![Diagramas-De-Sequencia-Interaction2-Avaliar-Espa-o-4.png](https://i.postimg.cc/W3ygJqLG/Diagramas-De-Sequencia-Interaction2-Avaliar-Espa-o-4.png)](https://postimg.cc/R6cNkF0h)
+[![Diagramas-De-Sequencia-Interaction2-Avaliar-Espa-o-4.png](https://i.postimg.cc/kgSLp7hh/Diagramas-De-Sequencia-Interaction2-Avaliar-Espa-o-4.png)](https://postimg.cc/jDs8WYTz)
 **Resumo:** Locatário avalia espaço que foi utilizado  
 **Ator Primário:** Locatário  
 **Precondições:**
@@ -81,7 +81,7 @@
 ***
 
 ## Caso de Uso - Realizar Pagamento
-[![Diagramas-De-Sequencia-Interaction3-Realizar-Pagamento-5.png](https://i.postimg.cc/kgyjRsjW/Diagramas-De-Sequencia-Interaction3-Realizar-Pagamento-5.png)](https://postimg.cc/HrV0fw1L)
+[![Diagramas-De-Sequencia-Interaction3-Realizar-Pagamento-5.png](https://i.postimg.cc/mDLqkCZ0/Diagramas-De-Sequencia-Interaction3-Realizar-Pagamento-5.png)](https://postimg.cc/sBLK0Bhc)
 **Resumo:** Locatário realiza pagamento de locação pendente.  
 **Ator Primário:** Locatário  
 **Atores Secundários:** Locador  
